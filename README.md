@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🌦️ Weather App
 
-## Getting Started
+A modern, responsive weather application built with Next.js, TypeScript, and Tailwind CSS. It fetches real-time weather data using a public weather API and displays current conditions, temperature, humidity, wind speed, and more — all in a clean and elegant UI.
 
-First, run the development server:
+🚀 Features
 
-```bash
+🌍 Search weather by city
+
+⛅ Real-time current weather information
+
+🌡️ Temperature, humidity, wind speed & condition icons
+
+📱 Fully responsive UI using Tailwind CSS
+
+⚡ Fast rendering powered by Next.js
+
+🔒 Type-safe codebase with TypeScript
+
+🎨 Clean, modern design
+
+🛠️ Tech Stack
+Technology	Purpose
+Next.js	Framework for building modern React apps
+TypeScript	Type-safety & cleaner development
+Tailwind CSS	Utility-first styling
+Weather API	Fetching live weather data
+📦 Installation & Setup
+
+Clone the repository:
+
+git clone https://github.com/priyanka0865/Weather-App
+
+
+Install dependencies:
+
+npm install
+
+
+Add your API key in .env.local:
+
+NEXT_PUBLIC_WEATHER_API_KEY=your_api_key_here
+
+
+Run the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open in browser:
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+http://localhost:3000
 
-## Learn More
+📁 Project Structure
+└── weather-app/
+    ├── public/
+    ├── src/
+    │   ├── components/
+    │   ├── pages/
+    │   ├── styles/
+    │   └── utils/
+    ├── .env.local
+    ├── package.json
+    └── README.md
 
-To learn more about Next.js, take a look at the following resources:
+🚀 Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project is optimized for Vercel deployment:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+vercel
